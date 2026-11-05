@@ -1,0 +1,1 @@
+_This wiki is a navigation layer — pages link back to the canonical files in the [repo](https://github.com/wilcox101-maker/poseidon_adv) to avoid drift. Edit the repo file, not the wiki. Fork of [Evil0ctopus/poseidon_adv](https://github.com/Evil0ctopus/poseidon_adv)._
