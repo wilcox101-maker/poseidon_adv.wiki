@@ -1,1 +1,1 @@
-_This wiki is a navigation layer — pages link back to the canonical files in the [repo](https://github.com/wilcox101-maker/poseidon_adv) to avoid drift. Edit the repo file, not the wiki. Fork of [Evil0ctopus/poseidon_adv](https://github.com/Evil0ctopus/poseidon_adv)._
+_This Wiki mirrors the project-site wiki, generated from the repo source so the two stay in sync. Also at [wilcox101-maker.github.io/poseidon_adv/wiki](https://wilcox101-maker.github.io/poseidon_adv/wiki/). Fork of [Evil0ctopus/poseidon_adv](https://github.com/Evil0ctopus/poseidon_adv)._
